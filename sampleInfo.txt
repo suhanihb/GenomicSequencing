@@ -1,0 +1,7 @@
+Name	Group
+Sample01	WT
+Sample02	KO
+Sample03	KO
+Sample04	WT
+Sample05	KO
+Sample06	WT
